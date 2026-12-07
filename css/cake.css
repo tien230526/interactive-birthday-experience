@@ -213,3 +213,130 @@ body {
     50% { opacity: 1; }
     100% { opacity: 0; }
 }
+
+
+/* Responsive adjustments adapted from the codetim variant. */
+/* Responsive adjustments */
+@media (max-width: 768px) {
+  .cake {
+    width: 240px;
+    height: 200px;
+    margin-top: -70px;
+    margin-left: -120px;
+  }
+
+  .plate {
+    width: 260px;
+    height: 100px;
+    left: -10px;
+  }
+
+  .layer-bottom {
+    width: 240px;
+    height: 80px;
+    top: 60px;
+  }
+
+  .layer-middle {
+    width: 190px;
+    height: 70px;
+    top: 30px;
+    left: 25px;
+  }
+
+  .layer-top {
+    width: 140px;
+    height: 60px;
+    top: 0;
+    left: 50px;
+  }
+
+  .icing {
+    width: 130px;
+    height: 55px;
+    left: 55px;
+  }
+
+  .drip1 {
+    top: 48px;
+    left: 10px;
+    height: 40px;
+    width: 30px;
+  }
+
+  .drip2 {
+    top: 60px;
+    left: 165px;
+    height: 40px;
+    width: 30px;
+  }
+
+  .drip3 {
+    top: 48px;
+    left: 85px;
+    width: 60px;
+    height: 40px;
+  }
+}
+
+@media (max-width: 500px) {
+  .cake {
+    width: 200px;
+    height: 180px;
+    margin-top: -60px;
+    margin-left: -100px;
+  }
+
+  .plate {
+    width: 220px;
+    height: 90px;
+    left: -10px;
+  }
+
+  .layer-bottom {
+    width: 200px;
+    height: 70px;
+    top: 54px;
+  }
+
+  .layer-middle {
+    width: 160px;
+    height: 60px;
+    top: 27px;
+    left: 20px;
+  }
+
+  .layer-top {
+    width: 120px;
+    height: 50px;
+    top: 0;
+    left: 40px;
+  }
+
+  .icing {
+    width: 110px;
+    height: 45px;
+    left: 45px;
+  }
+
+  .drip1 {
+    top: 42px;
+    left: 8px;
+    height: 35px;
+    width: 25px;
+  }
+
+  .drip2 {
+    top: 54px;
+    left: 140px;
+    height: 35px;
+    width: 25px;
+  }
+
+  .drip3 {
+    top: 42px;
+    left: 70px;
+    width: 50px;
+    height: 35px;
+  }
+} 
